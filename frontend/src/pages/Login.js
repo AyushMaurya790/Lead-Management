@@ -28,14 +28,8 @@ const Login = () => {
   return (
     <div className="auth-container">
       <div className="auth-card">
-        <h1>Welcome Back</h1>
+        <h1>investoxpert</h1>
         <p className="auth-subtitle">Sign in to manage your leads</p>
-        
-        <div className="test-credentials">
-          <h3>Test Credentials:</h3>
-          <p><strong>Admin:</strong> admin@example.com / admin123</p>
-          <p><strong>User:</strong> john@example.com / user123</p>
-        </div>
 
         <form onSubmit={handleSubmit}>
           <div className="form-group">
